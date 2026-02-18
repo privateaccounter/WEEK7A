@@ -1,0 +1,13 @@
+Sword	Sword	Blade made of blades!	Weapon	32	5	Common	False	1
+Scythe	Scythe	Reap	Weapon	24	2	Common	False	1
+Dagger	Dagger	Stab	Weapon	15	1	Common	True	32
+MetalScrap	Metal Scrap	Junk!	CraftingMaterial	5	1	Uncommon	True	32
+Diamond	Diamond	Shiny!	CraftingMaterial	42	1	Legendary	True	10
+HealthPotion	Health Potion	Drink it!	Potion	16	2	Rare	True	32
+StupidHat	Stupid Hat	Don't wear this in public.	Weapon	23	1	Rare	False	1
+BabyPimples	Baby Pimples	Witches do something to these.	CraftingMaterial	24	4	Uncommon	True	32
+Fork	Fork	Found in Kitchen!	Weapon	1	1	Uncommon	True	32
+GlassShards	Glass Shards	STOP DROPPING PLATES!	CraftingMaterial	2	2	Uncommon	True	32
+BeautyPotion	Beauty Potion	11/10 in a bottle.	Potion	421	1	Legendary	True	10
+ActualGun	Actual Gun	Oh my god, that is as it says.	Weapon	321	13	Legendary	False	1
+Poop	Poop	From a butt!	CraftingMaterial	0	32	Common	True	32
